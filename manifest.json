@@ -1,0 +1,9 @@
+{
+    "name": "ScrollSpeedMultiplier",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/jfrykman/On-TogetherScrollSpeedMultiplier",
+    "description": "Multiplies mouse scroll speed in On-Together menus for better usability.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2304"
+    ]
+}
